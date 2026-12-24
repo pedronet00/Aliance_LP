@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sistema para igrejas: membros, escalas e dízimos | Aliance</title>
-  <meta name="description" content="Aliance é o sistema de gestão (ERP) para igrejas: membros, escalas com confirmação por e-mail, EBD, dízimos e ofertas com recibo. Peça uma demonstração.">
+  <title>Sistema para igrejas grátis: membros, escalas e dízimos | Aliance</title>
+  <meta name="description" content="Aliance é o sistema de gestão (ERP) para igrejas: membros, escalas com confirmação por e-mail, EBD, dízimos e ofertas com recibo. Grátis: cadastre a sua.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <link rel="canonical" href="https://aliance.com.br/">
+  <link rel="canonical" href="https://aliance.app.br/">
   <meta name="theme-color" content="#6A3FB5">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Aliance">
-  <meta property="og:url" content="https://aliance.com.br/">
+  <meta property="og:url" content="https://aliance.app.br/">
   <meta property="og:title" content="Sua igreja organizada num só sistema">
-  <meta property="og:description" content="Membros, escalas, escola bíblica, dízimos e ofertas no mesmo lugar. Peça uma demonstração.">
-  <meta property="og:image" content="https://aliance.com.br/assets/og-aliance.png">
+  <meta property="og:description" content="Membros, escalas, escola bíblica, dízimos e ofertas no mesmo lugar. Cadastre sua igreja de graça.">
+  <meta property="og:image" content="https://aliance.app.br/assets/og-aliance.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Aliance, sistema de gestão para igrejas">
@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+  <script src="sistema.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -38,28 +39,30 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://aliance.com.br/#organizacao",
+        "@id": "https://aliance.app.br/#organizacao",
         "name": "Aliance",
-        "url": "https://aliance.com.br/",
-        "logo": "https://aliance.com.br/assets/icon-512.png"
+        "url": "https://aliance.app.br/",
+        "logo": "https://aliance.app.br/assets/icon-512.png"
       },
       {
         "@type": "WebSite",
-        "@id": "https://aliance.com.br/#site",
-        "url": "https://aliance.com.br/",
+        "@id": "https://aliance.app.br/#site",
+        "url": "https://aliance.app.br/",
         "name": "Aliance",
         "inLanguage": "pt-BR",
-        "publisher": { "@id": "https://aliance.com.br/#organizacao" }
+        "publisher": { "@id": "https://aliance.app.br/#organizacao" }
       },
       {
         "@type": "SoftwareApplication",
         "name": "Aliance",
-        "url": "https://aliance.com.br/",
+        "url": "https://aliance.app.br/",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Sistema de gestão para igrejas",
         "operatingSystem": "Navegador web",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL", "url": "https://sistema.aliance.app.br/cadastro" },
         "inLanguage": "pt-BR",
-        "image": "https://aliance.com.br/assets/og-aliance.png",
+        "image": "https://aliance.app.br/assets/og-aliance.png",
         "description": "Sistema de gestão (ERP) para igrejas com membresia, cultos, escalas, louvor, escola bíblica dominical, dízimos e ofertas e comunicados.",
         "featureList": [
           "Cadastro de membros, congregados e visitantes",
@@ -71,7 +74,7 @@
           "Comunicados por e-mail",
           "Várias congregações e acesso por perfil"
         ],
-        "publisher": { "@id": "https://aliance.com.br/#organizacao" }
+        "publisher": { "@id": "https://aliance.app.br/#organizacao" }
       },
       {
         "@type": "FAQPage",
@@ -82,7 +85,8 @@
           { "@type": "Question", "name": "Quem consegue ver os dízimos?", "acceptedAnswer": { "@type": "Answer", "text": "Só quem tem perfil de Administrador ou Tesouraria. Secretaria e líderes de ministério não veem o menu financeiro nem conseguem abrir essas telas." } },
           { "@type": "Question", "name": "Funciona para igreja com congregações?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Você cadastra a sede e as congregações, filtra painel, cultos e contribuições por cada uma e pode limitar um usuário à congregação dele." } },
           { "@type": "Question", "name": "O que o financeiro cobre?", "acceptedAnswer": { "@type": "Answer", "text": "As entradas: dízimos, ofertas, missões, campanhas e votos, com recibo numerado, estorno com motivo, resumo por período, acompanhamento dos dizimistas mês a mês e informe anual em PDF para cada membro." } },
-          { "@type": "Question", "name": "Quanto custa?", "acceptedAnswer": { "@type": "Answer", "text": "O valor é informado na conversa, antes de qualquer compromisso. Conte no formulário quantos membros a igreja tem para a resposta já vir com o que faz sentido para vocês." } }
+          { "@type": "Question", "name": "Como cadastro minha igreja?", "acceptedAnswer": { "@type": "Answer", "text": "Você mesmo faz o cadastro, sem falar com vendedor. Informe o nome da igreja, o seu nome e o seu e-mail. Você recebe um link para criar a senha, entra como administrador e convida o resto da equipe." } },
+          { "@type": "Question", "name": "Quanto custa?", "acceptedAnswer": { "@type": "Answer", "text": "Por enquanto, nada. O Aliance está gratuito: você cadastra a igreja e começa a usar, sem informar cartão." } }
         ]
       }
     ]
@@ -92,6 +96,8 @@
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <svg width="0" height="0" class="sprite" aria-hidden="true"><defs>
+  <symbol id="i-painel" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+  <symbol id="i-moeda" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 6v15M3 4h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6v14h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3H3z"/></symbol>
@@ -112,7 +118,8 @@
       <a href="#comecar">Como começar</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="botao botao-branco botao-menor" href="#contato">Pedir demonstração</a>
+    <a class="topo-entrar" href="https://sistema.aliance.app.br/entrar">Entrar</a>
+    <a class="botao botao-branco botao-menor" href="https://sistema.aliance.app.br/cadastro">Começar agora</a>
   </div>
 </header>
 
@@ -123,35 +130,93 @@
       <h1>Sua igreja organizada num só sistema</h1>
       <p>Membros, escalas, escola bíblica, dízimos e ofertas no mesmo lugar. A secretaria ganha tempo, a tesouraria presta contas e o pastor enxerga a igreja inteira.</p>
       <div class="acoes">
-        <a class="botao botao-branco" href="#contato">Pedir demonstração</a>
+        <a class="botao botao-branco" href="https://sistema.aliance.app.br/cadastro">Começar agora</a>
         <a class="botao botao-vazado" href="#beneficios">Ver os benefícios</a>
       </div>
-      <p class="abertura-nota">Não precisa instalar. Funciona no computador e no celular.</p>
+      <p class="abertura-nota">Gratuito, sem cartão e sem instalar nada. Você mesmo cadastra a igreja.</p>
     </div>
 
     <div class="faixa vitrine">
-      <div class="sistema app" role="img" aria-label="Painel do Aliance com membros, financeiro do mês, presença na escola bíblica e próximos cultos de uma igreja de exemplo">
-        <div class="sis-menu">
+      <p class="vitrine-dica">Experimente aqui mesmo: troque de tela, registre uma oferta e veja o painel mudar.</p>
+      <div class="sistema app" id="sistema" role="region" aria-label="Demonstração interativa do Aliance, com dados de uma igreja fictícia">
+        <nav class="sis-menu" aria-label="Telas da demonstração">
           <img src="assets/logo-horizontal-clara.png" alt="" width="797" height="148">
-          <span class="ativo">Painel</span><span>Membros</span><span>Cultos</span><span>Ministérios</span><span>Escalas</span><span>Músicas</span><span>Classes e chamada</span><span>Contribuições</span><span>Comunicados</span>
-        </div>
+          <button type="button" data-tela="painel" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-painel"/></svg>Painel</button>
+          <button type="button" data-tela="membros"><svg class="ic" aria-hidden="true"><use href="#i-pessoas"/></svg>Membros</button>
+          <button type="button" data-tela="escala"><svg class="ic" aria-hidden="true"><use href="#i-agenda"/></svg>Escalas</button>
+          <button type="button" data-tela="chamada"><svg class="ic" aria-hidden="true"><use href="#i-livro"/></svg>Chamada da EBD</button>
+          <button type="button" data-tela="lancar"><svg class="ic" aria-hidden="true"><use href="#i-moeda"/></svg>Lançar contribuição</button>
+          <div class="sis-resto"><p>No sistema completo você ainda tem cultos, louvor, comunicados e relatórios.</p><a href="https://sistema.aliance.app.br/cadastro">Começar agora</a></div>
+        </nav>
         <div class="sis-corpo">
-          <div class="sis-topo"><div><strong>Olá, Helena</strong><span>Igreja Vale da Graça</span></div></div>
-          <div class="sis-numeros">
-            <div><b>312</b><span>Membros</span></div><div><b>58</b><span>Congregados</span></div><div><b>7</b><span>Novos no mês</span></div><div><b>9</b><span>Batismos no ano</span></div>
-          </div>
-          <div class="sis-grade">
-            <div class="cartao"><p class="cartao-nome">Financeiro do mês</p>
-              <p class="grande">R$ 24.635,50</p><p class="sub"><em class="verde">3,1% acima</em> do mês anterior</p>
-              <div class="barra"><i style="flex:75"></i><i style="flex:20"></i><i style="flex:5"></i></div>
-              <ul class="legenda"><li>Dízimos<b>R$ 18.420,00</b></li><li>Ofertas<b>R$ 4.935,50</b></li><li>Outras entradas<b>R$ 1.280,00</b></li></ul></div>
-            <div class="cartao"><p class="cartao-nome">Próximos cultos</p>
-              <ul class="linhas"><li><span><b>Escola bíblica</b>Domingo, 09:00</span><em class="selo">1 escala</em></li><li><span><b>Culto da noite</b>Domingo, 19:00</span><em class="selo">3 escalas</em></li><li><span><b>Culto de oração</b>Quarta, 20:00</span><em class="selo">2 escalas</em></li></ul></div>
-          </div>
+          <section class="tela" data-de="painel" aria-label="Painel">
+            <div class="sis-topo"><div><h2 tabindex="-1">Olá, Helena</h2><span>Igreja Vale da Graça</span></div></div>
+            <div class="sis-numeros">
+              <button type="button" data-tela="membros" data-filtro="Membro"><b id="p-membros">312</b><span>Membros</span></button>
+              <button type="button" data-tela="membros" data-filtro="Congregado"><b id="p-congregados">58</b><span>Congregados</span></button>
+              <button type="button" data-tela="membros" data-filtro="Visitante"><b id="p-visitantes">21</b><span>Visitantes</span></button>
+              <div><b id="p-novos">7</b><span>Novos no mês</span></div>
+            </div>
+            <div class="sis-grade">
+              <div class="cartao"><p class="cartao-nome">Financeiro do mês <button type="button" class="elo" data-tela="lancar">Lançar</button></p>
+                <p class="grande" id="p-total">R$ 24.635,50</p><p class="sub"><em class="verde" id="p-variacao">3,1% acima</em> do mês anterior</p>
+                <div class="barra" id="p-barra"><i style="flex:18420"></i><i style="flex:4935"></i><i style="flex:1280"></i></div>
+                <ul class="legenda"><li>Dízimos<b id="p-dizimo">R$ 18.420,00</b></li><li>Ofertas<b id="p-oferta">R$ 4.935,50</b></li><li>Outras entradas<b id="p-outros">R$ 1.280,00</b></li></ul></div>
+              <div class="sis-pilha">
+                <div class="cartao"><p class="cartao-nome">Escalas <button type="button" class="elo" data-tela="escala">Ver escala</button></p>
+                  <ul class="pendencias"><li><b id="p-rascunhos">1</b><span id="p-rascunhos-t">escala futura em rascunho</span></li><li><b id="p-pendentes">0</b><span id="p-pendentes-t">confirmações pendentes</span></li></ul></div>
+                <div class="cartao"><p class="cartao-nome">EBD de domingo <button type="button" class="elo" data-tela="chamada">Fazer chamada</button></p>
+                  <p class="ebd"><b id="p-ebd">81%</b> <span class="sub" id="p-ebd-t">79 de 97 presentes</span></p><div class="medidor"><i id="p-ebd-m" style="width:81%"></i></div></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="tela" data-de="membros" aria-label="Membros" hidden>
+            <div class="sis-topo"><div><h2 tabindex="-1">Membros</h2><span>Membros, congregados e visitantes cadastrados.</span></div><button type="button" class="btn btn-primario" id="m-novo" aria-expanded="false" aria-controls="m-form">Novo cadastro</button></div>
+            <form class="cartao m-form" id="m-form" novalidate hidden>
+              <div><label class="rotulo" for="m-nome">Nome completo</label><input class="campo" id="m-nome" maxlength="60" autocomplete="off" aria-describedby="m-erro"><p class="erro" id="m-erro" role="alert"></p></div>
+              <div><label class="rotulo" for="m-situacao">Situação</label><select class="campo" id="m-situacao"><option>Membro</option><option>Congregado</option><option>Visitante</option></select></div>
+              <div class="m-acoes"><button class="btn btn-primario">Salvar</button><button type="button" class="btn btn-claro" id="m-cancelar">Cancelar</button></div>
+            </form>
+            <div class="cartao">
+              <div class="m-filtros"><div><label class="rotulo" for="m-busca">Buscar</label><input class="campo" type="search" id="m-busca" placeholder="Nome" autocomplete="off"></div>
+                <div><label class="rotulo" for="m-filtro">Situação</label><select class="campo" id="m-filtro"><option value="">Todas</option><option>Membro</option><option>Congregado</option><option>Visitante</option></select></div></div>
+              <ul class="linhas" id="m-lista"></ul>
+              <p class="sub m-conta" id="m-conta" aria-live="polite"></p>
+            </div>
+          </section>
+
+          <section class="tela" data-de="escala" aria-label="Escalas" hidden>
+            <div class="sis-topo"><div><h2 tabindex="-1">Louvor, culto da noite</h2><span>Domingo, 19:00 <em class="selo" id="e-status">Rascunho</em></span></div><button type="button" class="btn btn-primario" id="e-publicar">Publicar</button></div>
+            <p class="e-aviso" id="e-aviso" role="status">Escolha quem toca violão e publique. A equipe recebe o convite por e-mail.</p>
+            <div class="cartao"><ul class="linhas e-lista" id="e-lista"></ul></div>
+          </section>
+
+          <section class="tela" data-de="chamada" aria-label="Chamada da EBD" hidden>
+            <div class="sis-topo"><div><h2 tabindex="-1">Chamada, classe Jovens</h2><span>Toque no nome de quem veio.</span></div><button type="button" class="btn btn-claro" id="c-todos">Todos presentes</button></div>
+            <div class="cartao"><ul class="c-lista" id="c-lista"></ul>
+              <div class="c-rodape"><p aria-live="polite"><b id="c-conta"></b><span class="sub" id="c-estado">Ainda não salvo</span></p><button type="button" class="btn btn-primario" id="c-salvar">Salvar chamada</button></div></div>
+          </section>
+
+          <section class="tela" data-de="lancar" aria-label="Lançar contribuição" hidden>
+            <div class="sis-topo"><div><h2 tabindex="-1">Lançar contribuição</h2><span>Cada lançamento gera um recibo numerado.</span></div></div>
+            <p class="recibo pronto" id="l-recibo" role="status" hidden></p>
+            <form class="cartao l-form" id="l-form" novalidate>
+              <div class="l-dupla">
+                <div><label class="rotulo" for="l-valor">Valor</label><div class="valor"><span>R$</span><input id="l-valor" class="campo" inputmode="numeric" autocomplete="off" placeholder="0,00" aria-describedby="l-valor-erro"></div><p class="erro" id="l-valor-erro" role="alert"></p></div>
+                <div><label class="rotulo" for="l-quem">Quem contribuiu</label><select class="campo l-quem" id="l-quem" aria-describedby="l-quem-erro"></select><p class="erro" id="l-quem-erro" role="alert"></p></div>
+              </div>
+              <fieldset class="chips"><legend class="rotulo">Tipo</legend>
+                <label><input type="radio" name="l-tipo" value="Oferta" checked><span>Oferta</span></label><label><input type="radio" name="l-tipo" value="Dízimo"><span>Dízimo</span></label><label><input type="radio" name="l-tipo" value="Missões"><span>Missões</span></label><label><input type="radio" name="l-tipo" value="Campanha"><span>Campanha</span></label></fieldset>
+              <fieldset class="chips"><legend class="rotulo">Forma de pagamento</legend>
+                <label><input type="radio" name="l-forma" value="Pix" checked><span>Pix</span></label><label><input type="radio" name="l-forma" value="Dinheiro"><span>Dinheiro</span></label><label><input type="radio" name="l-forma" value="Cartão"><span>Cartão</span></label></fieldset>
+              <div class="l-rodape"><button class="btn btn-primario">Registrar contribuição</button><button type="button" class="elo" data-tela="painel" id="l-ver" hidden>Ver no painel</button></div>
+            </form>
+          </section>
+          <p class="sis-toast" id="s-toast" role="status"></p>
         </div>
       </div>
-      <div class="notinha notinha-1 app" aria-hidden="true"><i><svg class="ic"><use href="#i-check"/></svg></i><span><b>Lucas confirmou presença</b>Violão, culto da noite</span></div>
-      <div class="notinha notinha-2 app" aria-hidden="true"><i><svg class="ic"><use href="#i-carta"/></svg></i><span><b>Recibo nº 1043 enviado</b>Dízimo de R$ 350,00</span></div>
+      <p class="vitrine-nota">Igreja e pessoas fictícias. Nada do que você digitar aqui é enviado ou guardado.</p>
     </div>
   </section>
 
@@ -258,7 +323,7 @@
         </div>
       </article>
 
-      <div class="chamado"><p>Quer ver isso com a rotina da sua igreja?</p><a class="botao botao-roxo" href="#contato">Pedir demonstração</a></div>
+      <div class="chamado"><p>Cadastre sua igreja e monte a primeira escala hoje.</p><a class="botao botao-roxo" href="https://sistema.aliance.app.br/cadastro">Começar agora</a></div>
     </div>
   </section>
 
@@ -281,7 +346,7 @@
       <div>
         <h2 id="seg-t">O dízimo de cada um só aparece para quem cuida dele</h2>
         <p>Você define o perfil de cada pessoa da equipe. Quem é da recepção não abre o financeiro, e o líder só mexe no ministério que lidera.</p>
-        <a class="botao botao-branco" href="#contato">Pedir demonstração</a>
+        <a class="botao botao-branco" href="https://sistema.aliance.app.br/cadastro">Começar agora</a>
       </div>
       <div class="tabela-caixa" tabindex="0" role="region" aria-label="Acesso por perfil">
         <table>
@@ -296,9 +361,9 @@
     <div class="faixa">
       <h2 id="com-t" class="centro">Começar é simples</h2>
       <ol class="passos">
-        <li><h3>Você pede a demonstração</h3><p>A conversa é pelo WhatsApp, sobre a rotina da sua igreja.</p></li>
-        <li><h3>A gente cria a sua igreja</h3><p>Você recebe o convite por e-mail, cria a senha e entra.</p></li>
-        <li><h3>Você chama a equipe</h3><p>Secretaria, tesouraria e líderes, cada um com seu perfil.</p></li>
+        <li><h3>Cadastre a igreja</h3><p>Informe o nome da igreja, o seu nome e o seu e-mail.</p></li>
+        <li><h3>Crie sua senha</h3><p>O link chega no seu e-mail. Você entra como administrador.</p></li>
+        <li><h3>Chame a equipe</h3><p>Convide secretaria, tesouraria e líderes, cada um com seu perfil.</p></li>
       </ol>
     </div>
   </section>
@@ -312,29 +377,27 @@
       <details><summary>Quem consegue ver os dízimos?</summary><p>Só quem tem perfil de Administrador ou Tesouraria. Secretaria e líderes de ministério não veem o menu financeiro nem conseguem abrir essas telas.</p></details>
       <details><summary>Funciona para igreja com congregações?</summary><p>Sim. Você cadastra a sede e as congregações, filtra painel, cultos e contribuições por cada uma e pode limitar um usuário à congregação dele.</p></details>
       <details><summary>O que o financeiro cobre?</summary><p>As entradas: dízimos, ofertas, missões, campanhas e votos, com recibo numerado, estorno com motivo, resumo por período, acompanhamento dos dizimistas mês a mês e informe anual em PDF para cada membro.</p></details>
-      <details><summary>Quanto custa?</summary><p>O valor é informado na conversa, antes de qualquer compromisso. Conte no formulário quantos membros a igreja tem para a resposta já vir com o que faz sentido para vocês.</p></details>
+      <details><summary>Como cadastro minha igreja?</summary><p>Você mesmo faz o cadastro, sem falar com vendedor. Informe o nome da igreja, o seu nome e o seu e-mail. Você recebe um link para criar a senha, entra como administrador e convida o resto da equipe.</p></details>
+      <details><summary>Quanto custa?</summary><p>Por enquanto, nada. O Aliance está gratuito: você cadastra a igreja e começa a usar, sem informar cartão.</p></details>
     </div>
   </section>
 
-  <section class="contato" id="contato" aria-labelledby="cont-t">
+  <section class="contato" id="cadastro" aria-labelledby="cad-t">
     <div class="faixa contato-grade">
       <div>
-        <h2 id="cont-t">Veja como o Aliance funciona na sua igreja</h2>
-        <p>Preencha três campos e continue pelo WhatsApp. Você tira suas dúvidas e conhece o sistema antes de decidir.</p>
-        <ul class="certos">
-          <li><svg class="ic"><use href="#i-check"/></svg>Sem compromisso</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Sem instalar nada</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Para igrejas com ou sem congregações</li>
-        </ul>
+        <h2 id="cad-t">Sua igreja pode começar a usar hoje</h2>
+        <p>O Aliance está gratuito. Faça o cadastro, crie sua senha e já entre com a sua igreja pronta para receber a equipe.</p>
       </div>
-      <!-- Número que recebe os pedidos: DDI + DDD + número, só dígitos -->
-      <form class="pedido" id="form-contato" data-whatsapp="5518991667210" novalidate>
-        <div><label for="c-nome">Seu nome</label><input id="c-nome" name="nome" autocomplete="name" required aria-describedby="c-nome-erro"><p class="erro" id="c-nome-erro" role="alert"></p></div>
-        <div><label for="c-igreja">Nome da igreja</label><input id="c-igreja" name="igreja" autocomplete="organization" required aria-describedby="c-igreja-erro"><p class="erro" id="c-igreja-erro" role="alert"></p></div>
-        <div><label for="c-tamanho">Quantos membros, mais ou menos?</label><select id="c-tamanho" name="tamanho"><option>Até 100</option><option>De 100 a 300</option><option>De 300 a 1.000</option><option>Mais de 1.000</option></select></div>
-        <button class="botao botao-roxo">Pedir demonstração</button>
-        <p class="pedido-nota" id="form-nota" role="status">Abre o WhatsApp com a mensagem pronta. Nada fica guardado nesta página.</p>
-      </form>
+      <div class="pedido">
+        <h3>Para cadastrar, você só precisa de:</h3>
+        <ul class="certos">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Nome da igreja</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Seu nome</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Seu e-mail</li>
+        </ul>
+        <a class="botao botao-roxo" href="https://sistema.aliance.app.br/cadastro">Começar agora</a>
+        <p class="pedido-nota">Já tem acesso? <a href="https://sistema.aliance.app.br/entrar">Entrar</a></p>
+      </div>
     </div>
   </section>
 </main>
@@ -342,8 +405,8 @@
 <footer class="rodape"><div class="faixa rodape-linha">
   <img src="assets/logo-horizontal-clara.png" alt="Aliance" width="797" height="148" loading="lazy">
   <p>Sistema de gestão para igrejas</p>
-  <nav aria-label="Rodapé"><a href="#beneficios">Benefícios</a><a href="#seguranca">Segurança</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <nav aria-label="Rodapé"><a href="#beneficios">Benefícios</a><a href="#seguranca">Segurança</a><a href="#duvidas">Dúvidas</a><a href="https://sistema.aliance.app.br/entrar">Entrar</a></nav>
 </div></footer>
-<div class="barra-fixa" id="barra-fixa"><a class="botao botao-roxo" href="#contato">Pedir demonstração</a></div>
+<div class="barra-fixa" id="barra-fixa"><a class="botao botao-roxo" href="https://sistema.aliance.app.br/cadastro">Começar agora</a></div>
 </body>
 </html>

@@ -45,26 +45,11 @@
   // Tabela de perfis
   $$('#perfis tr').forEach(tr => tr.insertAdjacentHTML('beforeend', [...tr.dataset.p].map(v => (v === '1' ? `<td><span role="img" aria-label="Acessa">${icone('check')}</span></td>` : '<td class="nao"><span role="img" aria-label="Não acessa">–</span></td>')).join('')));
 
-  // Celular: o botão fixo some no topo e quando o formulário está na tela.
+  // Celular: o botão fixo some no topo e quando o cadastro está na tela.
   const visiveis = new Set();
   const obs = new IntersectionObserver(es => {
     es.forEach(e => (e.isIntersecting ? visiveis.add(e.target) : visiveis.delete(e.target)));
     id('barra-fixa').classList.toggle('visivel', !visiveis.size);
   });
-  [document.querySelector('.abertura .acoes'), id('contato')].forEach(x => obs.observe(x));
-
-  // Pedido de demonstração
-  const form = id('form-contato'), FALTA = { nome: 'Informe seu nome.', igreja: 'Informe o nome da igreja.' };
-  Object.keys(FALTA).forEach(n => form.elements[n].addEventListener('input', e => erroEm(e.target, id(`c-${n}-erro`), '')));
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const f = form.elements, faltam = Object.keys(FALTA).filter(n => !f[n].value.trim());
-    Object.keys(FALTA).forEach(n => erroEm(f[n], id(`c-${n}-erro`), faltam.includes(n) ? FALTA[n] : ''));
-    if (faltam.length) { f[faltam[0]].focus(); return; }
-    const texto = `Olá! Sou ${f.nome.value.trim()}, da ${f.igreja.value.trim()}. Quero uma demonstração do Aliance.\nMembros: ${f.tamanho.value}`;
-    const url = `https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(texto)}`;
-    window.open(url, '_blank', 'noopener');
-    const a = Object.assign(document.createElement('a'), { href: url, target: '_blank', rel: 'noopener', textContent: 'Abrir o WhatsApp' });
-    id('form-nota').replaceChildren('Mensagem pronta: é só enviar. Não abriu? ', a);
-  });
+  [document.querySelector('.abertura .acoes'), id('cadastro')].forEach(x => obs.observe(x));
 })();
