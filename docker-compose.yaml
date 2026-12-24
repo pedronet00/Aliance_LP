@@ -1,0 +1,13 @@
+name: aliance-lp
+services:
+  aliance_lp:
+    image: caddy:2
+    container_name: aliance_lp
+    restart: unless-stopped
+    volumes:
+      - ./site:/usr/share/caddy:ro
+    networks: [infra]
+
+networks:
+  infra:
+    external: true
